@@ -10,4 +10,6 @@ mybtn.addEventListener("click", changeButtonColor);
 
 
 
-
+document.getElementById("joker").addEventListener("click",function(){
+    alert("Shasank has a girlfriend")
+})
